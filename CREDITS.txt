@@ -1,0 +1,44 @@
+CREDITS AND LICENSES
+Tony Ford's Quick Launch
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team
+
+I made this app, and I'm glad to share it free. It stands on the shoulders of some great free software. Here's who deserves the thanks, and the licenses they use.
+
+PYTHON
+  License: Python Software Foundation License.   https://www.python.org
+
+SQLITE  (the built-in database that keeps everything you save)
+  License: Public domain.   https://www.sqlite.org
+
+TCL/TK  (the window toolkit)
+  License: Tcl/Tk license (BSD style).   https://www.tcl.tk
+
+PILLOW  (pictures)
+  License: HPND.   https://python-pillow.org
+
+PYSTRAY  (the icon by the clock and Windows notifications)
+  License: GNU LGPL v3.   https://github.com/moses-palmer/pystray
+  pystray is used as a separate, unmodified library. Its source code is available at the link above.
+
+SIX  (helper used by pystray)
+  License: MIT.   https://github.com/benjaminp/six
+
+CERTIFI  (trusted certificates for safe HTTPS to Google)
+  License: Mozilla Public License 2.0.   https://github.com/certifi/python-certifi
+
+PYINSTALLER  (turns the app into one .exe)
+  License: GPLv2 or later with a special exception that lets apps made with it use any license.
+  https://pyinstaller.org
+
+POPPINS  (font used when drawing the framed picture)
+  License: SIL Open Font License 1.1.   https://github.com/itfoundry/poppins
+
+GOOGLE
+  The optional Google features use Google's free public APIs (Calendar, Tasks, Drive, and the Gemini API)
+  with your own Google account and your own keys. Google, Google Calendar, Google Tasks, Google Drive and
+  Gemini are trademarks of Google LLC. I'm not connected to or endorsed by Google.
+
+THIS APP
+  Free to use and share, exactly as it is, including at a business. No modifications, no profit, not for
+  use in paid content. Not open source.
+  Ideas and bug reports are welcome on my GitHub Issues page.

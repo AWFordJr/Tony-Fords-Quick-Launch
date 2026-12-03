@@ -1,0 +1,9 @@
+release/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+*.db-wal
+*.db-shm
+app.log
+forum_post_final.txt

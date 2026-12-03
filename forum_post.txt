@@ -1,0 +1,38 @@
+Tony Ford's Quick Launch v1.0 - Free One-Click Menu for Links, Programs, Notes & Reminders (Windows)
+
+By Anthony W. Ford, Jr. (Tony Ford) & AI Team
+
+I made a free Windows app that puts everything you open every day in one click: websites, programs, folders, files, notes, reminders and to-dos, all in one tidy menu. No ads, no accounts with me, no tracking and no stats. It works fully offline.
+
+Download: {{DOWNLOAD_LINK}}
+Source page and README: {{GITHUB_LINK}}
+
+What it does
+- One-click menu: save web links, programs, folders, files, text snippets, notes and reminders as tiles. Make your own groups, star favorites, search, and reorder.
+- Reminders: date and time, repeating daily, on weekdays, weekly or monthly. A popup and a Windows notification, with Done and Snooze. You can type it like you'd say it: "remind me Friday 3pm to call mom", and you check it before it's saved.
+- Notes: a simple editor with search and a trash.
+- To-do list with due dates.
+- Meds reminders with a Taken/Skip log. This is a personal reminder tool only, not medical advice and not a medical device. Always follow your doctor or pharmacist. Meds stay on your own PC.
+- Tools: a quick calculator and clipboard snippets.
+- Automatic backups that never overwrite old ones, plus export and import to a file.
+- A tray icon by the clock, and Start with Windows (off until you turn it on).
+
+Optional extras (both off by default)
+- Google sync, free with your own Google account: reminders go to a separate "Quick Launch Reminders" Google Calendar, to-dos to Google Tasks, and notes become plain-text files in a "Quick Launch Notes" folder in your Google Drive, plus Drive backups. Each one asks only for the smallest permission. The app can only see what it made, never the rest of your Calendar or Drive. A step-by-step guide is inside the app. No billing, no card.
+- AI helper using Google's Gemini free tier with your own free key: summarize or tidy a note, help you write, and turn plain words into reminders. It only sends the text you pick, when you press the button. Never your meds.
+
+Where your data is saved
+%AppData%\Tony Ford's AI Team\Quick Launch
+Everything stays on your computer unless you turn on Google sync. Nothing is sent to me. No stats.
+
+Windows may warn you
+Because the app isn't signed with a paid certificate, Windows SmartScreen may say it doesn't recognize it. If you downloaded it from my official link, choose More info, then Run anyway. The file's SHA-256 checksum is on the download page.
+
+Credits
+Built on Python, SQLite, Tcl/Tk, Pillow, pystray, certifi and PyInstaller. The full list is in the app under About > Credits. I'm not connected to or endorsed by Google.
+
+License
+Free to use and free to share, exactly as it is, including at a business. No modifications. No profit. Not for use in paid content. It is not open source. It comes as-is with no promises, and I'm not responsible for misuse.
+
+Ideas and bugs
+Got an idea, or something broke? Tell me in a reply here. If you find it on GitHub, please open an Issue there. I read all of them.

@@ -1,0 +1,20 @@
+Tony Ford's Quick Launch
+Copyright (c) Anthony W. Ford, Jr. (Tony Ford) & AI Team. All rights reserved.
+
+You may:
+  - use this app for free, for personal use or at a business
+  - share it with others for free, exactly as you received it, with this license and the credits included
+
+You may NOT:
+  - modify it, or share modified versions
+  - sell it, charge for it, or make any profit from it
+  - include it in paid content, paid products, paid courses or paid bundles
+  - remove or change the credits
+
+This is not open source software.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. I AM NOT RESPONSIBLE FOR HOW IT IS USED OR MISUSED.
+IT IS A PERSONAL REMINDER TOOL ONLY. IT IS NOT MEDICAL ADVICE AND NOT A MEDICAL DEVICE.
+
+Third-party software (Python, SQLite, Tcl/Tk, Pillow, pystray, six, certifi, PyInstaller) keeps its own licenses.
+They are listed in CREDITS.txt.
